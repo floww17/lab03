@@ -1,0 +1,11 @@
+name: e2-imgsz800
+model: yolov8n.pt
+data: configs/ppe.yaml
+epochs: 50
+imgsz: 800
+batch: 8
+seed: 42
+deterministic: true
+workers: 2
+optimizer: AdamW
+lr0: 0.000714
