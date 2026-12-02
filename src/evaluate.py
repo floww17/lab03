@@ -4,10 +4,10 @@ from ultralytics import YOLO
 
 
 def main():
-    name, data = sys.argv[1], sys.argv[2]
+    name, data, imgsz = sys.argv[1], sys.argv[2], int(sys.argv[3])
     runs = Path("runs/ppe").resolve()
     model = YOLO(str(runs / name / "weights" / "best.pt"))
-    m = model.val(data=data, split="test", project=str(runs),
+    m = model.val(data=data, split="test", imgsz=imgsz, project=str(runs),
                   name=name + "-test", exist_ok=True, plots=True, workers=2)
     print("mAP50:", m.box.map50, "mAP50-95:", m.box.map)
     print("P:", m.box.p, "R:", m.box.r)
