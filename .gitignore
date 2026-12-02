@@ -3,3 +3,12 @@ data/ppe_grouped/
 runs/
 *.pt
 .venv/
+__pycache__/
+data/ppe_grouped/
+data/data/
+assets/
+output/
+results/
+source_files/
+tree.txt
+reports/gallery/
