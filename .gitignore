@@ -12,3 +12,10 @@ results/
 source_files/
 tree.txt
 reports/gallery/
+__pycache__/
+assets/
+output/
+results/
+source_files/
+tree.txt
+reports/gallery/
