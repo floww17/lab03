@@ -1,4 +1,5 @@
 import csv
+import random
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -146,7 +147,9 @@ def main():
         wr.writerows(rows)
 
     for cat in CATS:
-        items = sorted(store[cat], key=lambda t: -t[0])
+        items = store[cat][:]
+        random.Random(42).shuffle(items)
+        items.sort(key=lambda t: -t[0])
         seen, tiles = set(), []
         for conf, p, preds, gts, b, cap in items:
             if p.name in seen or len(tiles) >= MAX_TILES:
