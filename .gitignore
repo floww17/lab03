@@ -19,3 +19,10 @@ results/
 source_files/
 tree.txt
 reports/gallery/
+data/raw_v30/
+
+data/raw_v30/
+data/data.yaml
+data/ppe_data.yaml
+data/README.dataset.txt
+data/README.roboflow.txt
