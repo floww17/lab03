@@ -1,0 +1,18 @@
+path: C:/Users/user/Documents/Своё/УЧЕБА/ИИ/Construction-Site-Safety-PPE-Detection-main/data/ppe_grouped
+train: train/images
+val: valid/images
+test: test/images
+nc: 10
+names:
+  [
+    "Hardhat",
+    "Mask",
+    "NO-Hardhat",
+    "NO-Mask",
+    "NO-Safety Vest",
+    "Person",
+    "Safety Cone",
+    "Safety Vest",
+    "machinery",
+    "vehicle",
+  ]
